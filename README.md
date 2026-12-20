@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cmf-flow-banner.svg" alt="CMF Flow" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="CMF Flow" width="100%" />
 </p>
 
 # CMF Flow
